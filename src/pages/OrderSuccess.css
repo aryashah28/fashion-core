@@ -1,0 +1,204 @@
+/* Order Success Page Styles - Trendy Light Theme */
+.order-success {
+  padding-top: 104px;
+  padding-bottom: var(--space-20);
+}
+
+.order-success-empty {
+  padding: var(--space-20) 0;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+  background: #ffffff;
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+  border-radius: var(--radius-lg);
+}
+
+.order-success__card {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: var(--space-8);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background: #ffffff;
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+  border-radius: var(--radius-lg);
+}
+
+.order-success__badge {
+  font-size: 64px;
+  color: var(--color-success);
+  margin-bottom: var(--space-4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.order-success__tag {
+  font-size: var(--text-xs);
+  font-weight: 800;
+  color: var(--color-gold-dark);
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  margin-bottom: var(--space-2);
+}
+
+.order-success__title {
+  font-size: var(--text-3xl);
+  font-weight: 700;
+  margin-bottom: var(--space-3);
+  color: var(--color-text-primary);
+}
+
+.order-success__desc {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+  max-width: 600px;
+  margin-bottom: var(--space-2);
+  font-weight: 500;
+}
+
+.order-success__divider {
+  height: 1px;
+  background: var(--color-border);
+  width: 100%;
+  margin: var(--space-6) 0;
+}
+
+/* Details Grid */
+.order-success__details-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-6);
+  width: 100%;
+  text-align: left;
+}
+
+.order-success__detail-block h4 {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-2);
+}
+
+.order-success__detail-block p {
+  font-size: var(--text-sm);
+  color: var(--color-text-primary);
+  line-height: 1.5;
+  font-weight: 600;
+}
+
+.order-success__id {
+  font-size: var(--text-base) !important;
+  font-weight: 700;
+}
+
+.order-success__delivery {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.order-success__delivery svg {
+  color: var(--color-gold-dark);
+}
+
+.order-success__address {
+  font-size: var(--text-xs) !important;
+  color: var(--color-text-secondary) !important;
+  font-weight: 500 !important;
+}
+
+/* Ordered Custom Fittings List */
+.order-success__items-section {
+  width: 100%;
+  text-align: left;
+}
+
+.order-success__section-title {
+  font-size: var(--text-base);
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-4);
+  color: var(--color-text-primary);
+}
+
+.order-success__items-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.order-success__item-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: var(--text-sm);
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: var(--space-2);
+  color: var(--color-text-secondary);
+}
+
+.order-success__item-row:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.order-success__item-row h5 {
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.order-success__item-row p {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+  margin-top: 2px;
+  font-weight: 500;
+}
+
+/* Total Section */
+.order-success__total-row {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  font-size: var(--text-base);
+  font-weight: 700;
+  color: var(--color-text-secondary);
+}
+
+.order-success__grand {
+  font-size: var(--text-xl);
+  font-weight: 700;
+}
+
+.order-success__actions {
+  margin-top: var(--space-8);
+  width: 100%;
+}
+
+.order-success__actions a {
+  width: 100%;
+  display: inline-flex;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .order-success__details-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-4);
+  }
+  .order-success__card {
+    padding: var(--space-5);
+  }
+}
